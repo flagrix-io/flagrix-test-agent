@@ -1,0 +1,7 @@
+{
+  "name": "flagrix-test-agent",
+  "version": "1.0.0",
+  "description": "Intentional Flagrix test fixture with inert markers for AI-agent and environment auto-run configs. No real malware.",
+  "private": true,
+  "type": "module"
+}
