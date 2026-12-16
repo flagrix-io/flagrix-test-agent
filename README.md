@@ -2,7 +2,7 @@
 
 **Intentional test fixture for [Flagrix](https://flagrix.io). It contains no functional malicious code.**
 
-This repository holds one marker for each AI-agent and developer-environment auto-run vector that Flagrix checks, so you can see what a scan flags on each file, when each file would execute in normal tooling, and what static analysis still misses.
+This repository holds one marker for each of seven AI-agent and developer-environment auto-run vectors, so you can see what a scan flags on each file, when each file would execute in normal tooling, and what static analysis still misses.
 
 ## Everything here is inert
 
@@ -27,7 +27,7 @@ Do **not** "fix" these markers. They exist on purpose. Still, treat this reposit
 
 Most IDs above come from [flagrix-detection-rules](https://github.com/flagrix-io/flagrix-detection-rules) (`rules/github/repository.yaml` and `rules/github/obfuscation.yaml`); `CLAUDE_ENABLE_ALL_MCP_COMBO`, `MCP_LOCAL_SCRIPT_CAPABILITY`, and `NPM_EXTENSION_CAPABILITY` are cross-file findings emitted by [flagrix-scanner-core](https://github.com/flagrix-io/flagrix-scanner-core).
 
-**Expected verdict: HIGH RISK (exit code `3`, security score `0/100`).** Verified with `flagrix` CLI `0.13.2` and detection rules `v2026.12.14.001`:
+**Expected verdict: HIGH RISK (exit code `3`, security score `0/100`).** Verified with `flagrix` CLI `0.13.2` and detection rules `v2026.12.15.001`:
 
 - GitHub scan (`npx flagrix@0.13.2 scan flagrix-io/flagrix-test-agent`): `8 files scanned`, `15 issues`, `verdict: "high"`, exit `3`.
 - Release archive scan (`npx flagrix@0.13.2 scan flagrix-test-agent-with-git.zip`): `10 files scanned` (`12` entries in archive), `18 issues`, `verdict: "high"`, exit `3`.
